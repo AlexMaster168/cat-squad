@@ -1,0 +1,21 @@
+# Unity
+CatSquad/[Ll]ibrary/
+CatSquad/[Tt]emp/
+CatSquad/[Oo]bj/
+CatSquad/[Ll]ogs/
+CatSquad/[Uu]ser[Ss]ettings/
+CatSquad/[Bb]uild/
+CatSquad/[Bb]uildWebGL/
+CatSquad/*.csproj
+CatSquad/*.sln
+CatSquad/.vs/
+CatSquad/.vscode/
+CatSquad/.idea/
+*.pidb
+*.userprefs
+crashlytics-build.properties
+
+# сборки и логи
+dist/
+build.log
+*.log
